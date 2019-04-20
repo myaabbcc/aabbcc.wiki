@@ -18,4 +18,6 @@ https://www.1aabb.cc
 
 备用地址：
 
-https://www.8aabb.cc
+https://www.2aabb.cc
+
+https://www.11aabb.cc
